@@ -52,3 +52,4 @@ Marketing Campaigns: Target Friday/Saturday with special offers to capitalize on
 Inventory Management: Improve forecasting by using demand trends from peak hours and top-selling items.
 
 Customer Experience: Use payment method insights to enhance convenience and encourage higher spend.
+Linkedin: https://www.linkedin.com/in/mohammed-al-tameemi-506a8a390
